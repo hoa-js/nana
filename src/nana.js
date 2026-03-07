@@ -26,7 +26,8 @@ export function nanaValidator (schemas) {
       const { valid, result, error } = validate(schema, value, `ctx.req.${key}`)
 
       if (!valid) {
-        ctx.throw(error.status || 400, error.message)
+        error.status = error.status || 400
+        throw error
       } else {
         ctx.req[key] = result
       }

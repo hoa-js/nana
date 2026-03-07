@@ -1,6 +1,6 @@
 {
   "name": "@hoajs/nana",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Nana validator middleware for Hoa.",
   "main": "./dist/cjs/nana.js",
   "type": "module",
